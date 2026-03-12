@@ -1,0 +1,5 @@
+# Sessions
+
+This directory stores conversation history in JSONL format.
+
+Each conversation is stored as a separate `.jsonl` file.
